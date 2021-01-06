@@ -50,7 +50,20 @@
 
 似たLCDパネルを元にした推測値です。
 
+
 <br>
+
+## 動作テスト用コード
+
+ - [GitHub - htlabnet/inside_magimajopures](https://github.com/htlabnet/inside_magimajopures)　（[@pcjpnet](https://twitter.com/pcjpnet) による ESP32 のテストスケッチ）
+ - [GitHub - kingyoPiyo/TFT_Test_48x640](https://github.com/kingyoPiyo/TFT_Test_48x640) 　（[@twi_kingyo](https://twitter.com/twi_kingyo) による Arduino Nano のテストスケッチ）
+
+
+<br>
+
+
+
+
 
 
 
