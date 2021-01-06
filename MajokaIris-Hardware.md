@@ -1,10 +1,10 @@
 # マジョカアイリス - ハードウェア解析まとめ
 
 
-
 <br>
 
-# ロット番号による差
+
+# ロット番号によるハードウェアの差
 
  - https://twitter.com/Kin_iro_MK/status/1346765161068068864
 
@@ -15,9 +15,21 @@
  - https://twitter.com/Kin_iro_MK/status/1346784098073755648
 
 
+
+
+
 <br>
 
+# 基板外見
 
+
+## 基板単体写真
+
+ - https://github.com/kingyoPiyo/TFT_Test_48x640/tree/main/doc/PWB
+
+
+
+<br>
 
 # 640x48 LCD パーツ詳細
 
