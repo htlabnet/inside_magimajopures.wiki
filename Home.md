@@ -4,7 +4,6 @@
 
 解析結果をまとめておきます。
 
-詳細は [Twitter #マジョカアイリスハック](https://twitter.com/search?q=%23%E3%83%9E%E3%82%B8%E3%83%A7%E3%82%AB%E3%82%A2%E3%82%A4%E3%83%AA%E3%82%B9%E3%83%8F%E3%83%83%E3%82%AF) を参照。
 
 <br>
 
@@ -18,7 +17,17 @@
 <br>
 
 
+
 # 現在存在している情報まとめ・リポジトリ
+
+## Twitter
+
+ - [Twitter ハッシュタグ #マジョカアイリスハック](https://twitter.com/search?q=%23%E3%83%9E%E3%82%B8%E3%83%A7%E3%82%AB%E3%82%A2%E3%82%A4%E3%83%AA%E3%82%B9%E3%83%8F%E3%83%83%E3%82%AF)
+ - [@bristlecorkscr1 - リスト - マジョカアイリスハック](https://twitter.com/i/lists/1346078602916290561)
+ - [@Tokonamesen - モーメント - マジョカアイリス解析まとめ](https://twitter.com/i/events/1345895373022216193)
+
+
+<br>
 
 ## @pcjpnet リポジトリ （今見ているWikiがあるリポジトリ）
 
@@ -26,8 +35,9 @@
 
 [@pcjpnet](https://twitter.com/pcjpnet) による ESP32 のテストスケッチ
 
-<br>
 
+
+<br>
 
 ## @twi_kingyo リポジトリ
 
@@ -77,10 +87,32 @@ kakoさんのTweet、ブログにて分解の情報
  - https://twitter.com/takumidevices/status/1344952308421935105
  - https://twitter.com/kamet93/status/1345289924388372480
  - https://twitter.com/Kin_iro_MK/status/1345630905402966017
+ - https://twitter.com/toufist/status/1345720562585280521
+ - https://twitter.com/devemin/status/1345717133322326017
+ - https://twitter.com/Kin_iro_MK/status/1345630905402966017
  - https://twitter.com/pcjpnet/status/1346340419710246912
  - https://twitter.com/pcjpnet/status/1346327949444694017
+ - https://twitter.com/JN1MOI/status/1346470317401624583
+ - https://twitter.com/shikarunochi/status/1346449084157108224
 
+<br>
 
+様々な情報が集まってくる
+
+ - https://twitter.com/takumidevices/status/1345359242304266242
+ - https://twitter.com/takumidevices/status/1345744849052389382
+ - https://twitter.com/takumidevices/status/1345303953253093378
+ - https://twitter.com/Kin_iro_MK/status/1345637658958053379
+ - https://twitter.com/devemin/status/1345720071193198593
+ - https://twitter.com/devemin/status/1345899162999480320
+ - https://twitter.com/devemin/status/1346631069957718017
+ - https://twitter.com/keshinomi_88pro/status/1345996472727212032
+ - https://twitter.com/keshinomi_88pro/status/1346067847005421568
+ - https://twitter.com/k33kkkk/status/1346068917261717506
+ - https://twitter.com/Natsu_umidigi/status/1346060607829598213
+ - https://twitter.com/murayahk/status/1346385837626249216
+ - https://twitter.com/oo4444/status/1346467043952922627
+ - https://twitter.com/betaEncoder/status/1346846844064727044
 
 <br>
 
@@ -224,6 +256,8 @@ ILI9342シリーズ、M5Stackと同じコントローラー
 ## 0:00
 
 [@lovyan03](https://twitter.com/lovyan03) と [@pcjpnet](https://twitter.com/pcjpnet) での話し合い中に、インターレースになっている説浮上
+
+ - https://twitter.com/lovyan03/status/1346736246144393216
 
 ドライバに流し込むデータは 320x96 で入れないとうまく描画されない？
 
