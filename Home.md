@@ -18,11 +18,22 @@
 <br>
 
 
-# 時系列
+# 現在存在している情報まとめ・リポジトリ
+
+ - https://github.com/kingyoPiyo/TFT_Test_48x640
+ - https://github.com/htlabnet/inside_magimajopures
+
+
+
+
+
+<br>
+
+# 時系列まとめ
 
 # 2018年4月1日～2019年3月24日
 
-テレビ放送
+テレビ放送されていた
 
 その後、2020年前半より、1000円前後で投げ売りされていた
 
