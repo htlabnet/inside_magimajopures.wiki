@@ -59,7 +59,12 @@
 <br>
 
 
+## @kakocom ブログ記事
 
+ - https://twitter.com/kakocom/status/1344324035295858688
+ - http://kako.com/blog/?p=52390
+
+事の発端と思われる。
 
 
 
