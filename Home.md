@@ -98,7 +98,10 @@ kakoさんのTweet、ブログにて分解の情報
 
 [@pcjpnet](https://twitter.com/pcjpnet) と [@twi_kingyo](https://twitter.com/twi_kingyo) でLCD解析Discord通話開始
 
+[@pokibon](https://twitter.com/pokibon) より似たLCDのピンアサイン情報
 
+ - https://twitter.com/pokibon/status/1346372345942822912
+ - https://japanese.alibaba.com/product-detail/1-44-inch-6-o-clock-128-128-resolution-tft-screen-panel-lcd-module-1600117115070.html
 
 <br>
 
@@ -115,8 +118,6 @@ kakoさんのTweet、ブログにて分解の情報
 ## 17:30
 
 ロジアナのダンプデータより、LCD側のドライバは ST7735 疑惑
-
- - https://japanese.alibaba.com/product-detail/1-44-inch-6-o-clock-128-128-resolution-tft-screen-panel-lcd-module-1600117115070.html?spm=a2700.8699010.normalList.4.15636cfd9zdZwZ
 
 [@twi_kingyo](https://twitter.com/twi_kingyo) うどんの解析中
 
