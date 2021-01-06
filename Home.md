@@ -20,6 +20,16 @@
 
 # 現在存在している情報まとめ・リポジトリ
 
+## このWiki
+
+ - [[マジョカアイリス - ハードウェア解析まとめ|MajokaIris-Hardware]]
+ - [[マジョカアイリス - ソフトウェア解析まとめ|MajokaIris-Software]]
+ - [[マジョカランタン - ハードウェア解析まとめ|MajokaLantern-Hardware]]
+ - [[マジョカランタン - ソフトウェア解析まとめ|MajokaLantern-Software]]
+
+
+<br>
+
 ## Twitter
 
  - [Twitter ハッシュタグ #マジョカアイリスハック](https://twitter.com/search?q=%23%E3%83%9E%E3%82%B8%E3%83%A7%E3%82%AB%E3%82%A2%E3%82%A4%E3%83%AA%E3%82%B9%E3%83%8F%E3%83%83%E3%82%AF)
