@@ -4,6 +4,7 @@
 
 解析結果をまとめておきます。
 
+（GitHubアカウントがあれば誰でも編集できるようにしたはず）
 
 <br>
 
@@ -267,8 +268,6 @@ ILI9342シリーズ、M5Stackと同じコントローラー
 
 [@lovyan03](https://twitter.com/lovyan03) と [@pcjpnet](https://twitter.com/pcjpnet) での話し合い中に、インターレースになっている説浮上
 
- - https://twitter.com/lovyan03/status/1346736246144393216
-
 ドライバに流し込むデータは 320x96 で入れないとうまく描画されない？
 
 <br>
@@ -280,6 +279,9 @@ ILI9342シリーズ、M5Stackと同じコントローラー
  - https://twitter.com/pcjpnet/status/1346481173392838658
 
 ドライバ内部では 320x96 での扱いで、それが2ピクセル行ずつ、640x48 のパネルに展開することが判明。
+
+ - https://twitter.com/lovyan03/status/1346736246144393216
+
 
 [@twi_kingyo](https://twitter.com/twi_kingyo) 基板上の部品取り外しが完了、写真撮影
 
