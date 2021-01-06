@@ -20,8 +20,24 @@
 
 # 現在存在している情報まとめ・リポジトリ
 
- - https://github.com/kingyoPiyo/TFT_Test_48x640
- - https://github.com/htlabnet/inside_magimajopures
+## @pcjpnet リポジトリ （今見ているWikiがあるリポジトリ）
+
+ - [GitHub - htlabnet/inside_magimajopures](https://github.com/htlabnet/inside_magimajopures)
+
+[@pcjpnet](https://twitter.com/pcjpnet) による ESP32 のテストスケッチ
+
+<br>
+
+
+## @twi_kingyo リポジトリ
+
+ - [GitHub - kingyoPiyo/TFT_Test_48x640](https://github.com/kingyoPiyo/TFT_Test_48x640) 
+
+[@twi_kingyo](https://twitter.com/twi_kingyo) による Arduino Nano のテストスケッチ
+
+<br>
+
+
 
 
 
