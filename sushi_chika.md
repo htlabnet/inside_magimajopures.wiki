@@ -52,7 +52,7 @@ LED に流れた電流量（ブラウンの液晶基板の場合。　テスタ�
 
 （pin20(LED+ Aアノード) ～ pin21,22(LED- Kカソード, (GND) ) 間）
 
-Arduino Nano で行う場合はこちら　→　[kingyoPiyo / TFT_Test_48x640](https://github.com/kingyoPiyo/TFT_Test_48x640)
+ESP32でなく、Arduino Nano で行う場合はこちら　→　[kingyoPiyo / TFT_Test_48x640](https://github.com/kingyoPiyo/TFT_Test_48x640)
 
 
 
