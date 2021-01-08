@@ -42,6 +42,9 @@ pin21,22　～　GND　～　別電源マイナス(-)
 
 私は最初aitendo の変換基板(22pin) を使いましたが、自分での半田付けが必要で、半田不良で数日を溶かしました。
 
+ESP32でなく、Arduino Nano で行いたい場合はこちら　→　[kingyoPiyo / TFT_Test_48x640](https://github.com/kingyoPiyo/TFT_Test_48x640)
+
+
 
 ## 参考：
 LED に流れた電流量（ブラウンの液晶基板の場合。　テスター目測、安定化電源でテスト）
@@ -51,9 +54,6 @@ LED に流れた電流量（ブラウンの液晶基板の場合。　テスタ�
 （グリーン液晶基板の場合は、また異なってきますので、テスターを電流モードにして直列にはさんで測定しながら抵抗値を決めると良いのではと思います。）
 
 （pin20(LED+ Aアノード) ～ pin21,22(LED- Kカソード, (GND) ) 間）
-
-ESP32でなく、Arduino Nano で行う場合はこちら　→　[kingyoPiyo / TFT_Test_48x640](https://github.com/kingyoPiyo/TFT_Test_48x640)
-
 
 
 直列の電流制限抵抗つけると、
