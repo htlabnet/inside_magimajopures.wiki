@@ -33,7 +33,7 @@ pin21,22　～　GND　～　別電源マイナス(-)
 
 →　[640x48_LCD_ESP32.ino](https://github.com/htlabnet/inside_magimajopures/blob/main/640x48_LCD_ESP32/640x48_LCD_ESP32.ino)
 
-Hello! 寿司チカ!!
+寿司チカdone!!
 
 ## 備考
 もし秋月の40pinコネクタ実装済みに22pin コネクタをつける時は、端っこに寄せてつけましたが、ショートに気を付けてください。
