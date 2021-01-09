@@ -120,7 +120,48 @@
 ## SoC(CPU)
 
 マジョカアイリスのメインチップ<br>
-SNC73127<br>
+
+# SNC73121
+http://www.sonix.com.tw/article-en-3758-22804<br>
+<br>
+製品の特徴<br>
+• Power supply: 2.7~3.6V<br> 
+• 32-bit CortexM0 <br>
+• Built-in a 16-bit DSP <br>
+• Built-in a PPU unit <br>
+• Built-in AES unit for network security<br>
+• Built-in ICE for debugging <br>
+• 12MHz crystal or IHRC (internal high RC) type for system clock <br>
+• 96 MIPS CPU <br>
+• Deep power down mode (800nA) <br>
+• Timer(32-bit/16-bit) and RTC <br>
+• Sampling Rate: 8 / 12 / 16 / 22.05 / 24 / 32 / 44.1 /48 KHz <br>
+• Low Voltage Reset <br>
+• Low Voltage Detect <br>
+• TFT: 8/16-bit RGB, 8/16-bit 8080 <br>
+• Multi-peripheral: SPI, I2S, MSP, 8080 LCM,TFT, SDIO,CMOS, SD card, SPI NAND Flash, SPI Flash, USB Device, USB Host<br>
+• Built-in OID Decoder unit <br>
+• PWMIO*6<br>
+• 6-CH SAR ADC<br>
+• I/O Ports: 72 I/O pins <br>
+<br>
+製品の説明<br>
+SNC7312チップは、マルチメディア・アプリケーション用の32ビットCortexTM M0プロセッサです。最大96MHzまで動作し、ARM CMSIS標準DSPライブラリを最適化しています。SNC7312は、他のM0プロセッサと比較して、オーディオ処理能力に優れており、ARM社が提供するCMSIS DSPライブラリと同等の性能を持っています。<br>
+<br>
+SNC7312はステレオMP3/WMA/AACの再生をサポートするだけでなく、いくつかの先進的なオーディオアルゴリズムを提供します：ボイスチャージャー、ビート検出など。ARMはKeilやCoocoxなどの開発環境を統合し、ユーザーは簡単にシステムを起動することができます。<br>
+<br>
+画像処理では、cmosセンサーインターフェースとPPUにSNC7312を搭載しています。PPUは、2D画像の動きやゲームデザインを支援します。また、SNC7312はSDRAMインターフェースをサポートしており、モーションJPEG記録にも対応しています。<br>
+<br>
+SNC7312には、TFT LCDインターフェース、SPIマスター/スレーブインターフェース、SD/MMCコントローラ、SDIOホスト、USB2.0高速デバイス/ホスト、オーディオADC、ステレオDAC、内蔵アンプ、6ch SAR ADCなどの周辺機器が内蔵されています。<br>
+<br>
+
+ブロック図<br>
+http://www.sonix.com.tw/images/22804/3146D7A1853372CCE050007F01000741<br>
+
+
+<br>
+
+# SNC73127<br>
 http://www.sonix.com.tw/article-tw-3755-30022<br>
 
 データシートはダウンロードできなくなってしまった？<br>
@@ -145,15 +186,7 @@ http://www.sonix.com.tw/article-tw-3755-30022<br>
 • DSP ICE IF<br>
 • I/O Ports: 37 I/O pins<br>
 <br>
-製品の説明<br>
-SNC7312チップは、マルチメディア・アプリケーション用の32ビットCortexTM M0プロセッサです。最大96MHzまで動作し、ARM CMSIS標準DSPライブラリを最適化しています。SNC7312は、他のM0プロセッサと比較して、オーディオ処理能力に優れており、ARM社が提供するCMSIS DSPライブラリと同等の性能を持っています。<br>
-<br>
-SNC7312はステレオMP3/WMA/AACの再生をサポートするだけでなく、いくつかの先進的なオーディオアルゴリズムを提供します：ボイスチャージャー、ビート検出など。ARMはKeilやCoocoxなどの開発環境を統合し、ユーザーは簡単にシステムを起動することができます。<br>
-<br>
-画像処理では、cmosセンサーインターフェースとPPUにSNC7312を搭載しています。PPUは、2D画像の動きやゲームデザインを支援します。また、SNC7312はSDRAMインターフェースをサポートしており、モーションJPEG記録にも対応しています。<br>
-<br>
-SNC7312には、TFT LCDインターフェース、SPIマスター/スレーブインターフェース、SD/MMCコントローラ、SDIOホスト、USB2.0高速デバイス/ホスト、オーディオADC、ステレオDAC、内蔵アンプ、6ch SAR ADCなどの周辺機器が内蔵されています。<br>
-<br>
+
 ブロック図<br>
 http://www.sonix.com.tw/images/30022/5361644C8E532B33E050007F01003515
 
