@@ -27,7 +27,7 @@
  - [[マジョカアイリス - ソフトウェア解析まとめ|MajokaIris-Software]]
  - [[マジョカランタン - ハードウェア解析まとめ|MajokaLantern-Hardware]]
  - [[マジョカランタン - ソフトウェア解析まとめ|MajokaLantern-Software]]
-
+ - [[（Lチカならぬ）寿司チカ|sushi_chika]]
 
 <br>
 
