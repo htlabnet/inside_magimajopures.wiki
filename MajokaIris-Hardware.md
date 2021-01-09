@@ -80,9 +80,9 @@
 
 | LCDピン番号 | ピン名 | I/O | 概要 |
 |----|----|----|----|
-| 1 | GND | Power | |
+| 1 | GND | - | |
 | 2 | RST | I | Low Active |
-| 3 | GND | Power | |
+| 3 | GND | - | |
 | 4 | D0 | I | |
 | 5 | D1 | I | |
 | 6 | D2 | I | |
@@ -91,17 +91,17 @@
 | 9 | D5 | I | |
 |10 | D6 | I | |
 |11 | D7 | I | |
-|12 | GND | Power |  |
+|12 | GND | - |  |
 |13 | RD | I | |
 |14 | WR | I | |
 |15 | CS | I | |
 |16 | DC | I | |
 |17 | TE | O | 未接続 |
-|18 | VDD | Power | +3.3V |
-|19 | VDDIO | Power | +3.3V |
-|20 | LED+ | Power | |
-|21 | LED- | Power | |
-|22 | GND | Power | |
+|18 | VDD | - | +3.3V |
+|19 | VDDIO | - | +3.3V |
+|20 | LED+ | - | |
+|21 | LED- | - | |
+|22 | GND | - | |
 
 似たLCDパネルを元にした推測値です。
 
