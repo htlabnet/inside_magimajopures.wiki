@@ -13,7 +13,7 @@
 |  J2418B  |  Rev.2 |  金  | 2GB, 4GB | 
 |  J3118C  |  REV:01 |  金  | なし | 
 
-参考情報
+参考
  - https://twitter.com/AjiNekomemo/status/1347855655500013570
  - https://twitter.com/zins_work_shop/status/1346990344617922561
  - https://twitter.com/komikoni/status/1346836944173469696
@@ -29,10 +29,15 @@
 
  2種類あり
 
- - Magic Wand Main Rev.2
-   - https://twitter.com/keshinomi_88pro/status/1345996472727212032
+ - Magic Wand Main Rev.2 ([Cepia LLCの製品](https://ofdragonsfairiesandwizards.com/wizard-wand/)を流用？)
  - Iris Wand Main PCB REV:01
-   - https://twitter.com/takumidevices/status/1345744849052389382
+
+ REV:01の方が後期型だと思われる。<br>
+ Rev.2基板に比べてコストダウンが進んでいることや、REV:01のシルク印字に「Iris」と固有名詞が入っていることが理由。
+
+ 参考
+ - https://twitter.com/keshinomi_88pro/status/1345996472727212032
+ - https://twitter.com/takumidevices/status/1345744849052389382
 
 ## LCD
 
@@ -41,10 +46,6 @@
  - 緑色(リジッド)
  - 金色(フレキ)
    - https://twitter.com/Kin_iro_MK/status/1346784098073755648
-
-
-
-
 
 <br>
 
@@ -107,6 +108,7 @@
 
  - [GitHub - htlabnet/inside_magimajopures](https://github.com/htlabnet/inside_magimajopures)　（[@pcjpnet](https://twitter.com/pcjpnet) による ESP32 のテストスケッチ）
  - [GitHub - kingyoPiyo/TFT_Test_48x640](https://github.com/kingyoPiyo/TFT_Test_48x640) 　（[@twi_kingyo](https://twitter.com/twi_kingyo) による Arduino Nano のテストスケッチ）
+ - [GitHub - keshikan/Iris_LCD_sample](https://github.com/keshikan/Iris_LCD_sample) 　（[@keshinomi_88pro](https://twitter.com/keshinomi_88pro) による STM32 のテストスケッチ）
 
 
 <br>
