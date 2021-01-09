@@ -6,7 +6,20 @@
 
 # ロット番号によるハードウェアの差
 
- - https://twitter.com/Kin_iro_MK/status/1346765161068068864
+|  ロット番号  | メイン基板  |  LCD  | SDカード |
+| ---- | ---- | ---- | ---- |
+|  J2018B  |  Rev.2 |  緑、金  | 2GB, 4GB | 
+|  J2418B  |  Rev.2 |  金  | 2GB, 4GB | 
+|  J3118C  |  REV:01 |  金  | なし | 
+
+参考情報
+ - https://twitter.com/AjiNekomemo/status/1347855655500013570
+ - https://twitter.com/zins_work_shop/status/1346990344617922561
+ - https://twitter.com/komikoni/status/1346836944173469696
+ - https://twitter.com/twi_kingyo/status/1346796038070308864
+ - https://twitter.com/degochi/status/1347806633661906944
+ - https://twitter.com/itatyoko/status/1347464568549740544
+ - https://twitter.com/sgch07/status/1347810917883338752
 
 <br>
 
