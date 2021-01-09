@@ -58,6 +58,14 @@
 
 <br>
 
+## @keshinomi_88pro リポジトリ
+
+ - [GitHub - keshikan/Iris_LCD_sample](https://github.com/keshikan/Iris_LCD_sample)
+
+[@keshinomi_88pro](https://twitter.com/keshinomi_88pro) による STM32 のテストスケッチ
+
+<br>
+
 
 ## @kakocom ブログ記事
 
