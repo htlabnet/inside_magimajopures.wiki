@@ -117,6 +117,45 @@
 
 <br>
 
+## CPU
+
+マジョカアイリスのメインチップ
+SNC73127
+http://www.sonix.com.tw/article-tw-3755-30022
+
+データシートはダウンロードできなくなってしまった？
+
+製品の特徴
+• Power supply: 2.7V~3.6V
+• 32-bit CortexM0
+• Built-in a 16-bit DSP
+• Built-in AES unit for network security
+• Built-in ICE for debugging
+• 12MHz crystal
+• 96 MIPS CPU
+• Deep power down mode (800nA)
+• Timer(32-bit/16-bit) and RTC
+• Low Voltage Reset
+• Low Voltage Detect
+• Multi-peripheral: SPI, MSP, SDIO,CMOS, SD card, SPI NAND Flash, SPI Flash, USB Host
+• PWMIO*4
+• 2-CH SAR ADC
+• 24-bit DAC
+• 16-bit ADC
+• DSP ICE IF
+• I/O Ports: 37 I/O pins
+
+製品の説明
+SNC7312チップは、マルチメディア・アプリケーション用の32ビットCortexTM M0プロセッサです。最大96MHzまで動作し、ARM CMSIS標準DSPライブラリを最適化しています。SNC7312は、他のM0プロセッサと比較して、オーディオ処理能力に優れており、ARM社が提供するCMSIS DSPライブラリと同等の性能を持っています。
+
+SNC7312はステレオMP3/WMA/AACの再生をサポートするだけでなく、いくつかの先進的なオーディオアルゴリズムを提供します：ボイスチャージャー、ビート検出など。ARMはKeilやCoocoxなどの開発環境を統合し、ユーザーは簡単にシステムを起動することができます。
+
+画像処理では、cmosセンサーインターフェースとPPUにSNC7312を搭載しています。PPUは、2D画像の動きやゲームデザインを支援します。また、SNC7312はSDRAMインターフェースをサポートしており、モーションJPEG記録にも対応しています。
+
+SNC7312には、TFT LCDインターフェース、SPIマスター/スレーブインターフェース、SD/MMCコントローラ、SDIOホスト、USB2.0高速デバイス/ホスト、オーディオADC、ステレオDAC、内蔵アンプ、6ch SAR ADCなどの周辺機器が内蔵されています。
+
+ブロック図
+http://www.sonix.com.tw/images/30022/5361644C8E532B33E050007F01003515
 
 
 
