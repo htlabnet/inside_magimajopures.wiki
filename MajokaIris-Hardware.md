@@ -6,12 +6,12 @@
 
 # ロット番号によるハードウェアの差
 
-|  ロット番号  | メイン基板  |  LCD  | SDカード |
-| ---- | ---- | ---- | ---- |
-|  J1018B  |  Rev.2 |  緑  | 2GB | 
-|  J2018B  |  Rev.2 |  緑、金  | 2GB, 4GB | 
-|  J2418B  |  Rev.2 |  金  | 2GB, 4GB | 
-|  J3118C  |  REV:01 |  金  | なし | 
+|  ロット番号  | メイン基板  |  LCD  | SDカード | SoC |
+| ---- | ---- | ---- | ---- | ---- |
+|  J1018B  |  Rev.2 |  緑  | 2GB | SNC73121 |
+|  J2018B  |  Rev.2 |  緑、金  | 2GB, 4GB | SNC73121 |
+|  J2418B  |  Rev.2 |  金  | 2GB, 4GB | SNC73121 |
+|  J3118C  |  REV:01 |  金  | なし | SNC73127 |
 
 参考
  - https://twitter.com/AjiNekomemo/status/1347855655500013570
@@ -123,6 +123,9 @@
 
 SNC73121<br>
 http://www.sonix.com.tw/article-en-3758-22804<br>
+SNC73127<br>
+http://www.sonix.com.tw/article-tw-3755-30022<br>
+
 <br>
 製品の特徴<br>
 • Power supply: 2.7~3.6V<br> 
