@@ -123,8 +123,6 @@
 
 SNC73121<br>
 http://www.sonix.com.tw/article-en-3758-22804<br>
-SNC73127<br>
-http://www.sonix.com.tw/article-tw-3755-30022<br>
 
 <br>
 製品の特徴<br>
