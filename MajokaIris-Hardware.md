@@ -40,12 +40,14 @@
  参考
  - https://twitter.com/keshinomi_88pro/status/1345996472727212032
  - https://twitter.com/takumidevices/status/1345744849052389382
+ - https://twitter.com/devemin/status/1346297632176570368?s=20
 
 ## LCD
 
  2種類あり
 
  - 緑色(リジッド)
+   - https://twitter.com/devemin/status/1346276698887651329
  - 金色(フレキ)
    - https://twitter.com/Kin_iro_MK/status/1346784098073755648
 
