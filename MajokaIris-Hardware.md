@@ -10,9 +10,22 @@
 
 <br>
 
+## メイン基板
+
+ 2種類あり
+
+ - Magic Wand Main Rev.2
+   - https://twitter.com/keshinomi_88pro/status/1345996472727212032
+ - Iris Wand Main PCB REV:01
+   - https://twitter.com/takumidevices/status/1345744849052389382
+
 ## LCD
 
- - https://twitter.com/Kin_iro_MK/status/1346784098073755648
+ 2種類あり
+
+ - 緑色(リジッド)
+ - 金色(フレキ)
+   - https://twitter.com/Kin_iro_MK/status/1346784098073755648
 
 
 
