@@ -8,6 +8,7 @@
 
 |  ロット番号  | メイン基板  |  LCD  | SDカード |
 | ---- | ---- | ---- | ---- |
+|  J1018B  |  Rev.2 |  緑  | 2GB | 
 |  J2018B  |  Rev.2 |  緑、金  | 2GB, 4GB | 
 |  J2418B  |  Rev.2 |  金  | 2GB, 4GB | 
 |  J3118C  |  REV:01 |  金  | なし | 
@@ -20,6 +21,7 @@
  - https://twitter.com/degochi/status/1347806633661906944
  - https://twitter.com/itatyoko/status/1347464568549740544
  - https://twitter.com/sgch07/status/1347810917883338752
+ - https://twitter.com/Natsu_umidigi/status/1347111999788863488
 
 <br>
 
