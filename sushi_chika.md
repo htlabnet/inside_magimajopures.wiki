@@ -29,7 +29,9 @@ pin20～pin21 間はLEDバックライトになります
 
 pin21,22　～　GND　～　別電源マイナス(-)
 
-3. Arduino 環境で、寿司プログラムを書き込む
+3. Arduino 環境で、寿司プログラムを書き込む  
+
+LovyanGFXライブラリ 0.3.6以降を使用する。0.3.5以前には不具合があり正しく描画されません。
 
 →　[640x48_LCD_ESP32.ino](https://github.com/htlabnet/inside_magimajopures/blob/main/640x48_LCD_ESP32/640x48_LCD_ESP32.ino)
 
