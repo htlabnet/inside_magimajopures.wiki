@@ -16,6 +16,8 @@
 |  J3018A  |  Rev.2 | -  |  4GB  |  SNC73121  |
 |  J3118C  |  REV:01 |  金  | なし | SNC73127 |
 
+(確認できていない箇所は「-」と表記)
+
 参考
  - https://twitter.com/AjiNekomemo/status/1347855655500013570
  - https://twitter.com/zins_work_shop/status/1346990344617922561
