@@ -54,7 +54,7 @@
 
  - [GitHub - kingyoPiyo/TFT_Test_48x640](https://github.com/kingyoPiyo/TFT_Test_48x640) 
 
-[@twi_kingyo](https://twitter.com/twi_kingyo) による Arduino Nano のテストスケッチ
+[@twi_kingyo](https://twitter.com/twi_kingyo) による Arduino Nano と Tang-Nano FPGA のテストスケッチ
 
 <br>
 
