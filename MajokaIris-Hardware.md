@@ -9,10 +9,10 @@
 |  I1018A  |  - |  -  | - | - |
 |  J1018B  |  Rev.2 |  緑  | 2GB | SNC73121 |
 |  J1618B  |  Rev.2 | -  |  2GB  |  SNC73121  |
-|  I2018A  |  Rev.2 |  緑  | 2GB | SNC73121 |
+|  I2018A  |  Rev.2 |  緑  | 2GB | - |
 |  J2018B  |  Rev.2 |  緑、金  | 2GB, 4GB | SNC73121 |
 |  J2418B  |  Rev.2 |  金  | 2GB, 4GB | SNC73121 |
-|  I2818A  |  Rev.2 |  緑  | 2GB | SNC73121 |
+|  I2818A  |  Rev.2 |  緑  | 2GB | - |
 |  J3018A  |  Rev.2 | -  |  4GB  |  SNC73121  |
 |  J3118C  |  REV:01 |  金  | なし | SNC73127 |
 
