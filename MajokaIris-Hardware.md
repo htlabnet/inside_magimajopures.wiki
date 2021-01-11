@@ -9,9 +9,10 @@
 |  I1018A  |  - |  -  | - | - |
 |  J1018B  |  Rev.2 |  緑  | 2GB | SNC73121 |
 |  J1618B  |  Rev.2 | -  |  2GB  |  SNC73121  |
+|  I2018A  |  Rev.2 |  緑  | 2GB | SNC73121 |
 |  J2018B  |  Rev.2 |  緑、金  | 2GB, 4GB | SNC73121 |
-|  I2818A  |  Rev.2 |  -  | 2GB | - |
 |  J2418B  |  Rev.2 |  金  | 2GB, 4GB | SNC73121 |
+|  I2818A  |  Rev.2 |  緑  | 2GB | SNC73121 |
 |  J3018A  |  Rev.2 | -  |  4GB  |  SNC73121  |
 |  J3118C  |  REV:01 |  金  | なし | SNC73127 |
 
@@ -28,6 +29,8 @@
  - https://twitter.com/keshinomi_88pro/status/1347892414380273664
  - https://twitter.com/osakanataro2/status/1348256507817644032
  - https://twitter.com/tomorrow56/status/1347765324934832129
+ - https://twitter.com/supana1991/status/1348163048150683649
+ - https://twitter.com/sige_yang/status/1348248161077260291
 
 <br>
 
