@@ -6,6 +6,10 @@ Lチカならぬ寿司チカです。
 
 PJ さんの素晴らしい寿司に感謝♪
 
+●みなさまの作例　→
+
+https://twitter.com/search?q=from%3Apcjpnet%20%F0%9F%8D%A3&src=typed_query&f=live
+
 ## 用意
 * マジョカアイリス
 * ESP32マイコンと PC環境(Arduino)
