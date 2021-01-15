@@ -2,7 +2,9 @@
 Lチカならぬ寿司チカです。
 ブラウンの液晶基板とグリーンの液晶基板で、必要電源が変わってきます。
 
-電子工作初心者の @devemin が書いたものなので、何か変な事あればぜひTwitter [@devemin](https://twitter.com/devemin)の方でお教えください。
+（このページに関しては、電子工作初心者の @devemin が書いたものなので、何か変な事あればTwitter [@devemin](https://twitter.com/devemin)にて。）
+
+PJ さんの素晴らしい寿司に感謝♪
 
 ## 用意
 * マジョカアイリス
