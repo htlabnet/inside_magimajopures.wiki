@@ -122,7 +122,7 @@
  - [GitHub - htlabnet/inside_magimajopures](https://github.com/htlabnet/inside_magimajopures)　（[@pcjpnet](https://twitter.com/pcjpnet) による ESP32 のテストスケッチ）
  - [GitHub - kingyoPiyo/TFT_Test_48x640](https://github.com/kingyoPiyo/TFT_Test_48x640) 　（[@twi_kingyo](https://twitter.com/twi_kingyo) による Arduino Nano のテストスケッチ）
  - [GitHub - keshikan/Iris_LCD_sample](https://github.com/keshikan/Iris_LCD_sample) 　（[@keshinomi_88pro](https://twitter.com/keshinomi_88pro) による STM32 のテストスケッチ）
-
+ - [qiita - マジョカアイリス細長液晶をラズパイで使う](https://qiita.com/devemin/items/9a3a3d40538b782b39d2)　（[@devemin](https://twitter.com/devemin) による ラズパイでの動作例）
 
 <br>
 
