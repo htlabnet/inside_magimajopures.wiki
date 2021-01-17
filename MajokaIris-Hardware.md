@@ -8,7 +8,7 @@
 | ---- | ---- | ---- | ---- | ---- |
 |  I1018A  |  Rev.2 |  緑  | 2GB | SNC73121 |
 |  J1018B  |  Rev.2 |  緑  | 2GB | SNC73121 |
-|  J1618B  |  Rev.2 | -  |  2GB  |  SNC73121  |
+|  J1618B  |  Rev.2 |  金  | 2GB | SNC73121 |
 |  I2018A  |  Rev.2 |  緑  | 2GB | - |
 |  J2018B  |  Rev.2 |  緑、金  | 2GB, 4GB | SNC73121 |
 |  J2418B  |  Rev.2 |  金  | 2GB, 4GB | SNC73121 |
@@ -33,7 +33,7 @@
  - https://twitter.com/tomorrow56/status/1347765324934832129
  - https://twitter.com/supana1991/status/1348163048150683649
  - https://twitter.com/sige_yang/status/1348248161077260291
-
+ - https://twitter.com/ubundroid/status/1350389426145300480
 <br>
 
 ## メイン基板
