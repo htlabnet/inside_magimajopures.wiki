@@ -140,6 +140,12 @@ kakoさんのTweet、ブログにて分解の情報
 
 <br>
 
+# 2021/01/03
+
+[@pcjpnet](https://twitter.com/pcjpnet) と [@twi_kingyo](https://twitter.com/twi_kingyo) 、Amazonにて注文。
+
+<br>
+
 # 2021/01/05
 
 ## 0:00
@@ -153,6 +159,14 @@ kakoさんのTweet、ブログにて分解の情報
  - ドライバが乗って無くても前に[共同で製作したフレームバッファ](https://htlab.net/products/4-3-inch-tft-display-controller-1/)ですぐに表示できるだろう
  - 正月休日の最終日を丸一日使ってLCD解析タイムにしよう
 
+
+<br>
+
+## 12:30
+
+[@twi_kingyo](https://twitter.com/twi_kingyo) 着弾
+
+ - https://twitter.com/twi_kingyo/status/1346297270593961985
 
 <br>
 
@@ -173,7 +187,9 @@ kakoさんのTweet、ブログにて分解の情報
 
 [@twi_kingyo](https://twitter.com/twi_kingyo) Arduino Nanoでそのまま信号出すテストスケッチ製作開始
 
+[@pcjpnet](https://twitter.com/pcjpnet) 着弾
 
+ - https://twitter.com/pcjpnet/status/1346340419710246912
 
 <br>
 
