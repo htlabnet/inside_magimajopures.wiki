@@ -100,10 +100,10 @@
 | 9 | D5 | I | |
 |10 | D6 | I | |
 |11 | D7 | I | |
-|12 | GND | - |  |
+|12 | CS | I | 先端側CS MCUとLCDが1:1対応で他にSlaveを切り替えない場合はLow固定で可 |
 |13 | RD | I | LCDからデータをReadしない場合はHigh固定で可 |
 |14 | WR | I | 立ち上がりエッジでデータラッチ |
-|15 | CS | I | MCUとLCDが1:1対応で他にSlaveを切り替えない場合はLow固定で可 |
+|15 | CS | I | 根元側CS MCUとLCDが1:1対応で他にSlaveを切り替えない場合はLow固定で可 |
 |16 | DC | I | Low:CMD / High:Data |
 |17 | TE | O | 未接続 |
 |18 | VDD | - | +3.3V |
