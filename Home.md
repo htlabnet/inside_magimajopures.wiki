@@ -23,7 +23,7 @@
 
 # 現在存在している情報まとめ・リポジトリ
 
-## このWiki
+## このWiki内ページ
 
  - [[マジョカアイリス - ハードウェア解析まとめ|MajokaIris-Hardware]]
  - [[マジョカアイリス - ソフトウェア解析まとめ|MajokaIris-Software]]
@@ -76,12 +76,24 @@
 
 事の発端と思われる。
 
+<br>
 
+
+## 分解のススメ 第6回 マジョカアイリスハック
+
+[@pcjpnet](https://twitter.com/pcjpnet) にプレゼンの依頼が来たことがきっかけで、今回の一連の流れを発表することに。
+
+[@lovyan03](https://twitter.com/lovyan03) と共に、Zoom経由にてプレゼンを行った。
+
+ - [分解のススメ 第6回 について](https://medium.com/%E5%88%86%E8%A7%A3%E3%81%AE%E3%82%B9%E3%82%B9%E3%83%A1/bunkai06-26e91c52b824)
+ - [（動画）イベント全体のライブ配信](https://www.youtube.com/watch?v=M3HbeAPP7zI)
+ - [（動画）マジョカアイリスハック - PJ（@pcjpnet）](https://www.youtube.com/watch?v=1hwhMilDrz0)
+ - [（動画）続・マジョカアイリスハック - らびやん（@lovyan03）](https://www.youtube.com/watch?v=wV9PS9u4re0)
 
 
 <br>
 
-# 時系列まとめ
+# 時系列順まとめ
 
 # 2018年4月1日～2019年3月24日
 
@@ -340,6 +352,16 @@ LCD解析Discord通話終了
 動作スケッチ公開
 
  - https://github.com/htlabnet/inside_magimajopures
+
+
+<br>
+
+
+# 2021/01/30
+
+分解のススメ​ 第6回 にて発表を行う（詳細はこのページの上部セクションにリンクがある）
+
+<br>
 
 
 
